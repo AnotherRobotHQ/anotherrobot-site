@@ -56,7 +56,7 @@ export default function Home() {
 
       <section className="hero" aria-labelledby="hero-title">
         <div className="hero__copy">
-          <h1 id="hero-title">Curious.<br />Creative.<br />Human.<br /><span>(Mostly.)</span></h1>
+          <h1 id="hero-title">Curious.<br />Playful.<br />Human.<br /><span>(Mostly.)</span></h1>
           <p>Games, thoughts, tech, and little adventures from a friendly robot-brained human.</p>
         </div>
         <div className="hero__art" aria-hidden="true">
