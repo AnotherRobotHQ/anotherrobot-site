@@ -5,7 +5,7 @@ const featuredVideo = {
   title: 'Grand Theft Auto VI Gameplay',
   description: 'A relaxed playthrough with little robot-brained detours.',
   href: 'https://youtube.com/playlist?list=PLIB9GTyOzfTM&si=cb5Ev_SIrClVzrWG',
-  thumbnail: '/assets/featured-playlist.png'
+  thumbnail: '/assets/featured-playlist-gtavi.png'
 };
 
 export function FeaturedVideo() {
