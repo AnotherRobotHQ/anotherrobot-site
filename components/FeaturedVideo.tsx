@@ -2,9 +2,9 @@ import { ArrowIcon, YouTubeIcon } from './Icons';
 
 const featuredVideo = {
   label: 'Featured Playlist',
-  title: '007 First Light Gameplay',
+  title: 'Grand Theft Auto VI Gameplay',
   description: 'A relaxed playthrough with little robot-brained detours.',
-  href: 'https://www.youtube.com/playlist?list=PLJwd3ICq2_rMZAku4QfQGIlkVhRLhY4r4',
+  href: 'https://youtube.com/playlist?list=PLIB9GTyOzfTM&si=cb5Ev_SIrClVzrWG',
   thumbnail: '/assets/featured-playlist.png'
 };
 
