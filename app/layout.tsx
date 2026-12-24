@@ -1,13 +1,7 @@
-import type { Metadata } from 'next';
-import { Montserrat } from 'next/font/google';
-import './globals.css';
 
-const montserrat = Montserrat({
-  subsets: ['latin'],
-  weight: ['400', '500', '600', '700', '800', '900'],
-  variable: '--font-sans',
-  display: 'swap'
-});
+import type { Metadata } from 'next';
+import '@fontsource-variable/montserrat';
+import './globals.css';
 
 export const metadata: Metadata = {
   title: 'AnotherRobot',
@@ -17,7 +11,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={montserrat.variable}>{children}</body>
+      <body style={{ '--font-sans': '"Montserrat Variable"' } as React.CSSProperties}>
+        {children}
+      </body>
     </html>
   );
 }
